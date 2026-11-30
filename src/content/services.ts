@@ -1,7 +1,7 @@
 // Services & Packages page. Package copy is Yanicke's own updated package text (sent 2026-11-05),
 // kept word for word apart from capitals and small typos; one item per line with an icon.
 // Order is hers. Prices are the base price; every package adds 4.712% Hawaii GE tax, calculated
-// here to the cent (three of her own totals were off; see BRIEF.md).
+// here to the cent. Day-of, partial and full coordination prices updated by Yanicke 2026-11-30.
 // Marriage license: its own page (/marriage-license, in the menu since 2026-11-19 so couples can find it),
 // streamlined from https://www.zenjuweddingsnevents.com/marriage-license.
 import servicesHero from "../../public/images/current-site/portfolio-09.jpg"; // imported, so the banner gets a blurred preview while it loads
@@ -130,7 +130,7 @@ export const servicePackages: ServicePackage[] = [
     meaning: "Faithful",
     type: "Day-of coordination",
     summary: "Day-of management for your wedding, with no planning leading up.",
-    price: 2900,
+    price: 3500,
     photos: [
       img("package-hoopono-paradise-cove.jpg", "Newlyweds walking out to cheering guests at Paradise Cove"),
       img("package-kuulei-loulu-tent.jpg", "Sailcloth tent reception lit at dusk at Loulu Palms Estate"),
@@ -171,7 +171,7 @@ export const servicePackages: ServicePackage[] = [
     meaning: "In love",
     type: "Partial coordination",
     summary: "For couples who prefer to lead their own planning, with our team stepping in once your venue and three key vendors are booked.",
-    price: 4800,
+    price: 5000,
     photos: [
       img("package-ikealoha-golf-bridge.jpg", "Newlyweds on a wooden bridge in the greenery at the Royal Hawaiian Golf Club"),
       img("package-ikealoha-golf-table.jpg", "A cocktail table with a single bud vase in front of green mountains"),
@@ -260,7 +260,7 @@ export const servicePackages: ServicePackage[] = [
     meaning: "Beloved",
     type: "Full coordination",
     summary: "Full planning and the overall design of your event, with our team every step of the way.",
-    price: 7500,
+    price: 7800,
     popular: true,
     photos: [
       img("package-kuulei-garden-ceremony.jpg", "A garden ceremony set with a draped white canopy, white chairs and tropical plantings"),

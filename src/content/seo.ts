@@ -35,7 +35,7 @@ export const seo = {
     path: "/services",
     title: `Oahu Wedding Packages & Pricing | ${businessName}`,
     description:
-      "Oahu wedding packages from $2,900: barefoot and all-inclusive elopements, day-of, partial and full coordination, Zenju Platinum and marriage license steps.",
+      "Oahu wedding packages from $3,500: barefoot and all-inclusive elopements, day-of, partial and full coordination, Zenju Platinum and marriage license steps.",
     share: "Six Oahu wedding packages, from elopements to full coordination, with prices and everything included.",
   },
   license: {
