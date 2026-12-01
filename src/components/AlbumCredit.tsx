@@ -4,7 +4,7 @@ import { vendorCategories } from "@/content/vendors";
 // Any of her preferred vendors (Red Ring Studio is listed under Videographers).
 const vendors = vendorCategories.flatMap((c) => c.vendors);
 
-// An album's place on one line, then "Photos by <photographer> · 56 photos" on the next, on the Gallery
+// An album's place on one line, then "Photo Credit: <photographer> · 56 photos" on the next, on the Gallery
 // page and each album page. The photographer links to their own website (new tab): from the album's
 // creditUrl, or from her preferred vendors list.
 export function AlbumCredit({ album }: { album: Album }) {
@@ -15,7 +15,7 @@ export function AlbumCredit({ album }: { album: Album }) {
       {album.credit && (
         <>
           <span className="whitespace-nowrap">
-            Photos by{" "}
+            Photo Credit:{" "}
             {url ? (
               <a href={url} target="_blank" rel="noopener noreferrer" className="link-draw font-medium text-gold-deep">
                 {album.credit}

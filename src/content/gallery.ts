@@ -243,6 +243,21 @@ export const albums: Album[] = [
     ],
   },
   {
+    slug: "katelyn-cy",
+    title: "Katelyn + Cy",
+    place: "Paliku Gardens, Kualoa Ranch, Kāneʻohe",
+    credit: "IMF Visions",
+    story: "Tropical bouquets and coral linens, with Mokoliʻi rising behind the couple.",
+    photos: [
+      { src: "/images/gallery/katelyn-cy/IMG_6863", width: 1179, height: 1152, alt: "Katelyn and Cy’s wedding at Paliku Gardens, Kualoa Ranch, photo 1" },
+      { src: "/images/gallery/katelyn-cy/IMG_6793", width: 1179, height: 1072, alt: "Katelyn and Cy’s wedding at Paliku Gardens, Kualoa Ranch, photo 2" },
+      { src: "/images/gallery/katelyn-cy/IMG_6864", width: 1179, height: 1069, alt: "Katelyn and Cy’s wedding at Paliku Gardens, Kualoa Ranch, photo 3" },
+      { src: "/images/gallery/katelyn-cy/IMG_6879", width: 1015, height: 1630, alt: "Katelyn and Cy’s wedding at Paliku Gardens, Kualoa Ranch, photo 4" },
+      { src: "/images/gallery/katelyn-cy/IMG_6876", width: 1179, height: 468, alt: "Katelyn and Cy’s wedding at Paliku Gardens, Kualoa Ranch, photo 5" },
+      { src: "/images/gallery/katelyn-cy/IMG_6878", width: 1161, height: 488, alt: "Katelyn and Cy’s wedding at Paliku Gardens, Kualoa Ranch, photo 6" },
+    ],
+  },
+  {
     slug: "kyllie-kaiea",
     title: "Kyllie + Kaiea",
     place: "Kahala Hotel, Kāhala, Oʻahu",
