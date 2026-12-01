@@ -83,6 +83,8 @@ export const seo = {
 // Albums: "<Couple> | Gallery | …" and "<Couple> at <place>. <story>". The ones whose sentence runs
 // past 155 characters have their own shorter description.
 const albumDescriptions: Record<string, string> = {
+  "kyllie-kaiea":
+    "Kyllie + Kaiea at the Kahala Hotel, Oahu: a rainbow over the oceanfront lawn, a long lace train on the balcony, then dancing in the ballroom.",
   "shereen-robert":
     "Shereen + Robert at Dillingham Ranch, Waialua, Oahu: a ceremony beneath a great old tree in a ring of violet orchids, then dancing under the lights.",
   "jennifer-alex":

@@ -243,6 +243,23 @@ export const albums: Album[] = [
     ],
   },
   {
+    slug: "kyllie-kaiea",
+    title: "Kyllie + Kaiea",
+    place: "Kahala Hotel, Kāhala, Oʻahu",
+    credit: "Eugene Pham",
+    story: "A rainbow over the oceanfront lawn, a long lace train on the balcony, then dancing in the ballroom at the Kahala Hotel.",
+    photos: [
+      { src: "/images/gallery/kyllie-kaiea/IMG_6862", width: 1179, height: 1183, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 1" },
+      { src: "/images/gallery/kyllie-kaiea/IMG_2526", width: 827, height: 743, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 2" },
+      { src: "/images/gallery/kyllie-kaiea/IMG_6795", width: 1179, height: 1663, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 3" },
+      { src: "/images/gallery/kyllie-kaiea/IMG_2541", width: 1179, height: 652, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 4" },
+      { src: "/images/gallery/kyllie-kaiea/IMG_6794", width: 1179, height: 1644, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 5" },
+      { src: "/images/gallery/kyllie-kaiea/guestbook", width: 1440, height: 1800, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 6" },
+      { src: "/images/gallery/kyllie-kaiea/IMG_6861", width: 1179, height: 651, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 7" },
+      { src: "/images/gallery/kyllie-kaiea/IMG_6860", width: 1179, height: 765, alt: "Kyllie and Kaiea’s wedding at the Kahala Hotel, photo 8" },
+    ],
+  },
+  {
     slug: "maksim-albert",
     title: "Maksim + Albert",
     place: "Kualoa Ranch",
