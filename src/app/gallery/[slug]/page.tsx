@@ -3,14 +3,12 @@ import { albumSeo, pageMetadata } from "@/content/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { AlbumCredit } from "@/components/AlbumCredit";
 import { AlbumPhotos } from "@/components/AlbumPhotos";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ContactCta } from "@/components/sections/ContactCta";
 import { albums } from "@/content/gallery";
-import { vendorCategories } from "@/content/vendors";
-
-const photographers = vendorCategories.find((c) => c.id === "photographers")?.vendors ?? [];
 
 export function generateStaticParams() {
   return albums.map((album) => ({ slug: album.slug }));
@@ -56,7 +54,6 @@ async function Album({ params }: Pick<PageProps<"/gallery/[slug]">, "params">) {
   const index = albums.findIndex((a) => a.slug === slug);
   if (index === -1) notFound();
   const album = albums[index];
-  const photographerUrl = photographers.find((v) => v.name === album.credit)?.url;
   const prev = albums[(index - 1 + albums.length) % albums.length];
   const next = albums[(index + 1) % albums.length];
 
@@ -83,23 +80,7 @@ async function Album({ params }: Pick<PageProps<"/gallery/[slug]">, "params">) {
           </div>
           <div className="flex flex-col gap-3">
             <p className="text-lg leading-prose text-pretty text-ink/75">{album.story}</p>
-            <p className="text-meta text-ink/70">
-              {album.credit && (
-                <>
-                  Photos by{" "}
-                  {/* A photographer from her preferred vendors links to their own website (new tab). */}
-                  {photographerUrl ? (
-                    <a href={photographerUrl} target="_blank" rel="noopener noreferrer" className="link-draw font-medium text-gold-deep">
-                      {album.credit}
-                    </a>
-                  ) : (
-                    album.credit
-                  )}
-                  {" · "}
-                </>
-              )}
-              {album.photos.length} photos
-            </p>
+            <AlbumCredit album={album} />
           </div>
         </div>
       </div>
