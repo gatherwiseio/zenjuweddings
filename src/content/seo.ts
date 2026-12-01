@@ -56,8 +56,8 @@ export const seo = {
     path: "/gallery",
     title: `Oahu Wedding Gallery | ${businessName}`,
     description:
-      "Real Oahu weddings planned by Zenju Weddings and Events: Arvind + Victoria, Maksim + Albert at Kualoa Ranch, Onesis + Pavel at Loulu Palms Estate and more.",
-    share: "Real weddings planned by Zenju Weddings and Events across Oahu, from Kualoa Ranch to Loulu Palms Estate.",
+      "Real Oahu weddings planned by Zenju Weddings and Events, from Kualoa Ranch and Paliku Gardens to the Four Seasons Ko Olina and the Kahala Hotel.",
+    share: "Real weddings planned by Zenju Weddings and Events across Oahu, from Kualoa Ranch to the Kahala Hotel.",
   },
   contact: {
     path: "/contact",
