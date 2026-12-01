@@ -14,7 +14,7 @@ import { albums, galleryPage } from "@/content/gallery";
 export const metadata: Metadata = pageMetadata(seo.gallery);
 
 // Gallery: the albums as a zig-zag list (after brookekeegan.com/portfolio-weddings): a tall cover
-// on one side and the couple's names, then place, photographer and photo count on one line, and a View button on the other, alternating sides.
+// on one side and the couple's names, then the place on one line and photographer and photo count on the next, and a View button on the other, alternating sides.
 export default function GalleryPage() {
   const { hero } = galleryPage;
   return (
