@@ -10,6 +10,8 @@ export type Album = {
   title: string; // the couple's names
   place: string;
   credit?: string; // photographer
+  /** The photographer's website, when they aren't on her vendors list (vendors link from there). */
+  creditUrl?: string;
   story: string;
   photos: GalleryPhoto[]; // the first is the cover
   /** Where the cover crop centres (CSS object-position), so the couple's faces stay in the middle. */
@@ -168,6 +170,7 @@ export const albums: Album[] = [
     title: "Ritu + Ravi",
     place: "Paradise Cove, Oʻahu",
     credit: "Fletch Photography",
+    creditUrl: "https://www.fletchhawaii.com/",
     story: "An oceanfront ceremony beneath a canopy of blush roses, then dinner and dancing under a clear tent.",
     coverPosition: "50% 0%", // faces sit in the upper part of the photo: keep the top in both crops
     coverDrift: 2, // gentle drift so their heads stay in frame
