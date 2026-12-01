@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { ButtonLink } from "@/components/Button";
+import { GalleryImage } from "@/components/GalleryImage";
 import { Parallax } from "@/components/motion/Parallax";
 import { SectionHeading } from "@/components/SectionHeading";
 import { galleryPreview } from "@/content/site";
@@ -33,7 +33,7 @@ export function GalleryPreview() {
             >
               {/* Photo layer that drifts inside the tile as the page scrolls (see Parallax). */}
               <div data-parallax={drift[i]} className="absolute inset-0">
-                <Image
+                <GalleryImage
                   src={photo.src}
                   alt={photo.alt}
                   fill

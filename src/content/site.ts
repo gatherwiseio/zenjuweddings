@@ -28,15 +28,16 @@ export const pages = [
   { label: "Contact Us", href: "/contact", live: true },
 ];
 
-// Captions: from her portfolio page (zenjuweddingsnevents.com/about-3-1) where she labelled the photo;
-// otherwise a plain description of what's in the photo (no invented names or venues).
+// Homepage "Our Portfolio" grid: one photo from each of six albums, picked to suit its tile (user,
+// 2026-12-01): a landscape feature, two near-square tiles, one tall portrait and two wide strips.
+// `src` is the gallery photo's path without size or extension (GalleryImage picks the file).
 export const galleryPreview = [
-  { src: "/images/current-site/portfolio-01.jpg", caption: "Arvind & Victoria", alt: "Arvind and Victoria walking together at their Polish and Indian wedding" },
-  { src: "/images/current-site/portfolio-03.jpg", caption: "Ceremony", alt: "Arvind and Victoria at their Indian ceremony beneath a white floral mandap" },
-  { src: "/images/current-site/portfolio-07.jpg", caption: "Head table & cake", alt: "Head table with a white and blush floral runner, and the wedding cake behind" },
-  { src: "/images/current-site/portfolio-09.jpg", caption: "Tented reception", alt: "Reception tables dressed in white beneath a tented garden" },
-  { src: "/images/current-site/portfolio-18.jpg", caption: "Kualoa Ranch", alt: "Two grooms in green maile lei walking down the aisle at Kualoa Ranch" },
-  { src: "/images/current-site/portfolio-12.jpg", caption: "Bridal bouquet", alt: "Close-up of a white rose and tropical leaf bouquet" },
+  { src: "/images/gallery/maksim-albert/18", caption: "Maksim + Albert · Kualoa Ranch", alt: "Maksim and Albert in green maile lei, hand in hand beneath the Kualoa Ranch cliffs" },
+  { src: "/images/gallery/shereen-robert/IMG_6836", caption: "Shereen + Robert · Dillingham Ranch", alt: "Shereen and Robert kissing beneath an arch of violet and magenta orchids" },
+  { src: "/images/gallery/kyllie-kaiea/IMG_6795", caption: "Kyllie + Kaiea · Kahala Hotel", alt: "Kyllie on a balcony above the ocean, her long lace train spread behind her" },
+  { src: "/images/gallery/katelyn-cy/IMG_6863", caption: "Katelyn + Cy · Paliku Gardens", alt: "Katelyn and Cy holding hands and smiling back, with Mokoliʻi out in the bay" },
+  { src: "/images/gallery/rico-nicolette/IMG_6825", caption: "Rico + Nicolette · Four Seasons, Ko Olina", alt: "Rico and Nicolette on the rocky shoreline at Ko Olina" },
+  { src: "/images/gallery/lila-chuck/IMG_7590", caption: "Lila + Chuck · Heʻeia State Park", alt: "Lila looking back over her shoulder, her bridesmaids in bright dresses beside her by the water" },
 ];
 
 // "Find us on Zola" badge, from the embed code Zola gives vendors (supplied by the client).
