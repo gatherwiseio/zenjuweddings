@@ -45,19 +45,69 @@ export function lockScroll(locked: boolean) {
  */
 export function SmoothScroll() {
   const pathname = usePathname();
+  const currentPath = useRef(pathname);
   const firstPath = useRef(true);
+  // Where each page was last scrolled to, so Back and Forward return to the same spot (e.g. back
+  // from an album to where you were on the Gallery). Recording pauses from the moment a page change
+  // starts (a link click or Back/Forward) until the new page has been positioned.
+  const positions = useRef(new Map<string, number>());
+  const recording = useRef(true);
+  const backOrForward = useRef(false);
 
-  // Moving to another page (e.g. one gallery album to the next) always starts at the top. Lenis
-  // keeps its own scroll position across client-side navigations, so reset it as well as the
-  // window. Links to a section (/services#kuulei) are left to land on that section.
   useEffect(() => {
+    const onScroll = () => {
+      if (recording.current) positions.current.set(currentPath.current, window.scrollY);
+    };
+    const onPop = () => {
+      backOrForward.current = true;
+      recording.current = false;
+    };
+    const onClick = (event: MouseEvent) => {
+      const link = (event.target as Element | null)?.closest?.("a[href]");
+      if (link instanceof HTMLAnchorElement && link.origin === location.origin && link.pathname !== location.pathname) {
+        recording.current = false;
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("popstate", onPop);
+    document.addEventListener("click", onClick, true);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("popstate", onPop);
+      document.removeEventListener("click", onClick, true);
+    };
+  }, []);
+
+  // Moving to another page (e.g. one gallery album to the next) starts at the top; Back and Forward
+  // return to where that page was left. Lenis keeps its own scroll position across client-side
+  // navigations, so set it as well as the window. Links to a section (/services#kuulei) are left to
+  // land on that section.
+  useEffect(() => {
+    currentPath.current = pathname;
     if (firstPath.current) {
       firstPath.current = false;
       return;
     }
-    if (window.location.hash) return;
-    if (instance) instance.scrollTo(0, { immediate: true, force: true });
-    window.scrollTo({ top: 0, behavior: "instant" });
+    const restoring = backOrForward.current;
+    backOrForward.current = false;
+    if (!restoring && window.location.hash) {
+      recording.current = true;
+      return;
+    }
+    const top = restoring ? (positions.current.get(pathname) ?? 0) : 0;
+    const place = () => {
+      if (instance) {
+        instance.resize(); // the new page's height
+        instance.scrollTo(top, { immediate: true, force: true });
+      }
+      window.scrollTo({ top, behavior: "instant" });
+    };
+    place();
+    // Once more after the next paint, in case the page was still settling, then record again.
+    requestAnimationFrame(() => {
+      place();
+      recording.current = true;
+    });
   }, [pathname]);
 
   useEffect(() => {

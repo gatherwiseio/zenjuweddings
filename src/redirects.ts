@@ -49,4 +49,8 @@ const removedAlbums: Redirect[] = [
 
 // Always on: they only apply on whatever domain serves this site, so they can't touch her Wix
 // site, and nothing needs switching on when the domain moves here.
-export const oldSiteRedirects: Redirect[] = [...pages, ...blog, ...removedAlbums];
+// Albums hidden for now (user, 2026-12-01), sent to the gallery. Temporary (307), so search
+// engines keep the address in case the album comes back.
+const hiddenAlbums: Redirect[] = [{ source: "/gallery/more-love-stories", destination: "/gallery", permanent: false }];
+
+export const oldSiteRedirects: Redirect[] = [...pages, ...blog, ...removedAlbums, ...hiddenAlbums];

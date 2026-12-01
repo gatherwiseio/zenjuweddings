@@ -18,13 +18,15 @@ export type Album = {
   coverPosition?: string;
   /** How far the cover drifts and zooms as you scroll (percent, default 8). Lower it when heads sit close to the top edge. */
   coverDrift?: number;
+  /** Kept in the project but left off the site (no card, no page, not in the sitemap). */
+  hidden?: boolean;
 };
 
 export const galleryPage = {
   hero: { label: "Gallery", title: "Celebrations we’ve planned", image: galleryHero },
 };
 
-export const albums: Album[] = [
+const allAlbums: Album[] = [
   {
     slug: "lila-chuck",
     title: "Lila + Chuck",
@@ -316,6 +318,7 @@ export const albums: Album[] = [
   },
   {
     slug: "more-love-stories",
+    hidden: true, // hidden for now (user, 2026-12-01); its address goes to /gallery (src/redirects.ts)
     title: "More Love Stories",
     place: "Paradise Cove, Cafe Julia, Paliku Gardens and more",
     story: "Daniel + Tyler at Paradise Cove, Alex + Tasha, and a few more favorite moments from across Oʻahu.",
@@ -329,3 +332,6 @@ export const albums: Album[] = [
     ],
   },
 ];
+
+// The albums shown on the site, in order.
+export const albums = allAlbums.filter((album) => !album.hidden);
