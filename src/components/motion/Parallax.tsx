@@ -21,7 +21,8 @@ export function Parallax({ children, className = "" }: { children: ReactNode; cl
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         gsap.utils.toArray<HTMLElement>("[data-parallax]").forEach((el) => {
-          const drift = Number(el.dataset.parallax) || 6;
+          const drift = el.dataset.parallax === "" ? 6 : Number(el.dataset.parallax ?? 6);
+          if (!drift) return; // data-parallax="0": this photo stays still
           const frame = el.parentElement ?? el;
           gsap.fromTo(
             el,
