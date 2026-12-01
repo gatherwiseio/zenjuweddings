@@ -31,12 +31,14 @@ export const pages = [
 // Homepage "Our Portfolio" grid: one photo from each of six albums, picked to suit its tile (user,
 // 2026-12-01): a landscape feature, two near-square tiles, one tall portrait and two wide strips.
 // `src` is the gallery photo's path without size or extension (GalleryImage picks the file).
+// `position` moves the crop (CSS object-position) and `drift` softens the scroll movement, for a
+// photo whose heads sit near the top of its tile.
 export const galleryPreview = [
   { src: "/images/gallery/maksim-albert/18", caption: "Maksim + Albert · Kualoa Ranch", alt: "Maksim and Albert in green maile lei, hand in hand beneath the Kualoa Ranch cliffs" },
-  { src: "/images/gallery/shereen-robert/IMG_6836", caption: "Shereen + Robert · Dillingham Ranch", alt: "Shereen and Robert kissing beneath an arch of violet and magenta orchids" },
+  { src: "/images/gallery/onesis-pavel/IMG_6892", caption: "Onesis + Pavel · Loulu Palms Estate", alt: "Onesis and Pavel embracing beneath a white orchid arch by the sea" },
   { src: "/images/gallery/kyllie-kaiea/IMG_6795", caption: "Kyllie + Kaiea · Kahala Hotel", alt: "Kyllie on a balcony above the ocean, her long lace train spread behind her" },
   { src: "/images/gallery/katelyn-cy/IMG_6863", caption: "Katelyn + Cy · Paliku Gardens", alt: "Katelyn and Cy holding hands and smiling back, with Mokoliʻi out in the bay" },
-  { src: "/images/gallery/rico-nicolette/IMG_6825", caption: "Rico + Nicolette · Four Seasons, Ko Olina", alt: "Rico and Nicolette on the rocky shoreline at Ko Olina" },
+  { src: "/images/gallery/rico-nicolette/IMG_6825", caption: "Rico + Nicolette · Four Seasons, Ko Olina", alt: "Rico and Nicolette on the rocky shoreline at Ko Olina", position: "50% 15%", drift: 3 },
   { src: "/images/gallery/lila-chuck/IMG_7590", caption: "Lila + Chuck · Heʻeia State Park", alt: "Lila looking back over her shoulder, her bridesmaids in bright dresses beside her by the water" },
 ];
 

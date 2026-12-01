@@ -32,12 +32,13 @@ export function GalleryPreview() {
               className={`reveal-clip group relative overflow-hidden bg-fog ${tiles[i]} ${stagger[i]}`}
             >
               {/* Photo layer that drifts inside the tile as the page scrolls (see Parallax). */}
-              <div data-parallax={drift[i]} className="absolute inset-0">
+              <div data-parallax={photo.drift ?? drift[i]} className="absolute inset-0">
                 <GalleryImage
                   src={photo.src}
                   alt={photo.alt}
                   fill
                   sizes={i === 0 ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 25vw, 50vw"}
+                  style={photo.position ? { objectPosition: photo.position } : undefined}
                   className="motion-safe-transform object-cover transition-transform duration-(--duration-slow) ease-out-expo group-hover:scale-106"
                 />
               </div>
