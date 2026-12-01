@@ -49,10 +49,9 @@ export const vendorCategories: VendorCategory[] = [
     id: "officiants",
     label: "Officiants",
     vendors: [
-      { name: "Blake La Benz", with: "I Do Hawaiian Weddings", text: "Oʻahu officiant for beach and garden ceremonies.", url: "https://idohawaiianweddings.com" },
+      { name: "Brutus La Benz", text: "Kahu born and raised on Oʻahu, weaving Hawaiian oli and protocol into ceremonies for over 15 years.", url: "https://www.kylejlabenz.com/kahu-brutus", face: face("brutus-labenz") },
       { name: "June Dillinger", with: "I Do Hawaiian Weddings", text: "Owner of I Do Hawaiian Weddings, officiating beach and garden ceremonies on Oʻahu.", url: "https://idohawaiianweddings.com", face: face("june-dillinger") },
       { name: "Ryan Souza", with: "I Do Hawaiian Weddings", text: "Oʻahu officiant for beach and garden ceremonies.", url: "https://idohawaiianweddings.com", face: face("ryan-souza") },
-      { name: "Kalehua Featheran", text: "Officiant and ceremony planning on Oʻahu, on the beach and at tropical venues.", url: "https://kalehua.net", face: face("kalehua-featheran") },
     ],
   },
   {
