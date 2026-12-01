@@ -14,7 +14,7 @@ import { albums, galleryPage } from "@/content/gallery";
 export const metadata: Metadata = pageMetadata(seo.gallery);
 
 // Gallery: the albums as a zig-zag list (after brookekeegan.com/portfolio-weddings): a tall cover
-// on one side and the couple's names, place, photographer and photo count and a View button on the other, alternating sides.
+// on one side and the couple's names, then place, photographer and photo count on one line, and a View button on the other, alternating sides.
 export default function GalleryPage() {
   const { hero } = galleryPage;
   return (
@@ -62,7 +62,6 @@ export default function GalleryPage() {
                       <div
                         className={`flex flex-col gap-3 md:col-span-5 ${flip ? "md:order-1 md:col-start-2 md:items-end md:text-right" : "md:col-start-7"}`}
                       >
-                        <p className="label text-xs font-medium text-gold">{album.place}</p>
                         <h2 translate="no" className="text-4xl leading-heading font-extralight tracking-display text-balance md:text-6xl">
                           {album.title}
                         </h2>
