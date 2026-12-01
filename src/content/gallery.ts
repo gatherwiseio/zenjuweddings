@@ -1,5 +1,6 @@
 // Gallery: albums by couple, from the portfolio on her current site (zenjuweddingsnevents.com/about-3-1).
-// Names, venues and photo credits are from her gallery's own captions; the photos that
+// Names, venues and photo credits are from her gallery's own captions (venues and credits for
+// Rico + Nicolette through Arvind + Victoria from Yanicke, 2026-12-01); the photos that
 // carry no caption are grouped with their wedding by venue and look. Photos: public/images/gallery/<album>/.
 import galleryHero from "../../public/images/current-site/portfolio-10.jpg"; // imported, so the banner gets a blurred preview while it loads
 
@@ -90,101 +91,104 @@ export const albums: Album[] = [
   {
     slug: "rico-nicolette",
     title: "Rico + Nicolette",
-    place: "Oceanfront on Oʻahu", // venue to come from Yanicke
+    place: "Four Seasons, Ko Olina, Oʻahu",
+    credit: "Red Ring Studio",
     story: "An oceanfront celebration in white orchids and roses, with the sun setting over the Pacific.",
     coverPosition: "48% 50%", // their faces, centred in the 4:5 and square crops
     coverDrift: 2, // little headroom above the groom: a gentle drift keeps his head in frame
     photos: [
-      { src: "/images/gallery/rico-nicolette/IMG_6827", width: 1179, height: 642, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 1" },
-      { src: "/images/gallery/rico-nicolette/IMG_6925", width: 1179, height: 1392, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 2" },
-      { src: "/images/gallery/rico-nicolette/IMG_6825", width: 1179, height: 664, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 3" },
-      { src: "/images/gallery/rico-nicolette/IMG_6826", width: 1179, height: 639, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 4" },
-      { src: "/images/gallery/rico-nicolette/IMG_6920", width: 1179, height: 834, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 5" },
-      { src: "/images/gallery/rico-nicolette/IMG_6921", width: 1179, height: 1570, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 6" },
-      { src: "/images/gallery/rico-nicolette/IMG_6922", width: 1179, height: 1367, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 7" },
-      { src: "/images/gallery/rico-nicolette/IMG_6924", width: 1179, height: 1561, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 8" },
-      { src: "/images/gallery/rico-nicolette/IMG_6923", width: 1179, height: 874, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 9" },
-      { src: "/images/gallery/rico-nicolette/IMG_6917", width: 1002, height: 1532, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 10" },
-      { src: "/images/gallery/rico-nicolette/IMG_6919", width: 1179, height: 1472, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 11" },
-      { src: "/images/gallery/rico-nicolette/IMG_6916", width: 1179, height: 1640, alt: "Rico and Nicolette’s oceanfront wedding on Oʻahu, photo 12" },
+      { src: "/images/gallery/rico-nicolette/IMG_6827", width: 1179, height: 642, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 1" },
+      { src: "/images/gallery/rico-nicolette/IMG_6925", width: 1179, height: 1392, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 2" },
+      { src: "/images/gallery/rico-nicolette/IMG_6825", width: 1179, height: 664, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 3" },
+      { src: "/images/gallery/rico-nicolette/IMG_6826", width: 1179, height: 639, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 4" },
+      { src: "/images/gallery/rico-nicolette/IMG_6920", width: 1179, height: 834, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 5" },
+      { src: "/images/gallery/rico-nicolette/IMG_6921", width: 1179, height: 1570, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 6" },
+      { src: "/images/gallery/rico-nicolette/IMG_6922", width: 1179, height: 1367, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 7" },
+      { src: "/images/gallery/rico-nicolette/IMG_6924", width: 1179, height: 1561, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 8" },
+      { src: "/images/gallery/rico-nicolette/IMG_6923", width: 1179, height: 874, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 9" },
+      { src: "/images/gallery/rico-nicolette/IMG_6917", width: 1002, height: 1532, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 10" },
+      { src: "/images/gallery/rico-nicolette/IMG_6919", width: 1179, height: 1472, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 11" },
+      { src: "/images/gallery/rico-nicolette/IMG_6916", width: 1179, height: 1640, alt: "Rico and Nicolette’s wedding at the Four Seasons, Ko Olina, photo 12" },
     ],
   },
   {
     slug: "shereen-robert",
     title: "Shereen + Robert",
-    place: "Garden ceremony on Oʻahu", // venue to come from Yanicke
+    place: "Dillingham Ranch, Waialua, Oʻahu",
     credit: "Stephen Ludwig",
     story: "A ceremony beneath a great old tree, framed by a ring of orchids in violet and magenta, then dancing under the lights.",
     photos: [
-      { src: "/images/gallery/shereen-robert/IMG_6839", width: 1179, height: 1633, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 1" },
-      { src: "/images/gallery/shereen-robert/IMG_6801", width: 882, height: 928, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 2" },
-      { src: "/images/gallery/shereen-robert/IMG_6836", width: 1179, height: 785, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 3" },
-      { src: "/images/gallery/shereen-robert/IMG_6837", width: 1179, height: 1621, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 4" },
-      { src: "/images/gallery/shereen-robert/IMG_6840", width: 1179, height: 784, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 5" },
-      { src: "/images/gallery/shereen-robert/IMG_6838", width: 1179, height: 793, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 6" },
-      { src: "/images/gallery/shereen-robert/IMG_6841", width: 1179, height: 823, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 7" },
-      { src: "/images/gallery/shereen-robert/IMG_6842", width: 1179, height: 787, alt: "Shereen and Robert’s garden wedding on Oʻahu, photo 8" },
+      { src: "/images/gallery/shereen-robert/IMG_6839", width: 1179, height: 1633, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 1" },
+      { src: "/images/gallery/shereen-robert/IMG_6801", width: 882, height: 928, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 2" },
+      { src: "/images/gallery/shereen-robert/IMG_6836", width: 1179, height: 785, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 3" },
+      { src: "/images/gallery/shereen-robert/IMG_6837", width: 1179, height: 1621, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 4" },
+      { src: "/images/gallery/shereen-robert/IMG_6840", width: 1179, height: 784, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 5" },
+      { src: "/images/gallery/shereen-robert/IMG_6838", width: 1179, height: 793, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 6" },
+      { src: "/images/gallery/shereen-robert/IMG_6841", width: 1179, height: 823, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 7" },
+      { src: "/images/gallery/shereen-robert/IMG_6842", width: 1179, height: 787, alt: "Shereen and Robert’s wedding at Dillingham Ranch, photo 8" },
     ],
   },
   {
     slug: "kaylie-mitchell",
     title: "Kaylie + Mitchell",
-    place: "Windward Oʻahu", // venue to come from Yanicke
+    place: "Paliku Gardens, Kualoa Ranch, Kāneʻohe",
     story: "Tropical florals in coral, pink and gold, with views out to Mokoliʻi.",
     coverPosition: "50% 0%", // faces sit high in the photo: keep the top in both crops
     coverDrift: 2, // gentle drift so the bride's head stays in frame
     photos: [
-      { src: "/images/gallery/kaylie-mitchell/IMG_6890", width: 1179, height: 1549, alt: "Kaylie and Mitchell’s wedding on windward Oʻahu, photo 1" },
-      { src: "/images/gallery/kaylie-mitchell/IMG_6886", width: 1179, height: 872, alt: "Kaylie and Mitchell’s wedding on windward Oʻahu, photo 2" },
-      { src: "/images/gallery/kaylie-mitchell/IMG_6887", width: 1179, height: 1579, alt: "Kaylie and Mitchell’s wedding on windward Oʻahu, photo 3" },
-      { src: "/images/gallery/kaylie-mitchell/IMG_6889", width: 1179, height: 1555, alt: "Kaylie and Mitchell’s wedding on windward Oʻahu, photo 4" },
-      { src: "/images/gallery/kaylie-mitchell/IMG_6891", width: 1179, height: 1517, alt: "Kaylie and Mitchell’s wedding on windward Oʻahu, photo 5" },
-      { src: "/images/gallery/kaylie-mitchell/IMG_6888", width: 1179, height: 1554, alt: "Kaylie and Mitchell’s wedding on windward Oʻahu, photo 6" },
+      { src: "/images/gallery/kaylie-mitchell/IMG_6890", width: 1179, height: 1549, alt: "Kaylie and Mitchell’s wedding at Paliku Gardens, Kualoa Ranch, photo 1" },
+      { src: "/images/gallery/kaylie-mitchell/IMG_6886", width: 1179, height: 872, alt: "Kaylie and Mitchell’s wedding at Paliku Gardens, Kualoa Ranch, photo 2" },
+      { src: "/images/gallery/kaylie-mitchell/IMG_6887", width: 1179, height: 1579, alt: "Kaylie and Mitchell’s wedding at Paliku Gardens, Kualoa Ranch, photo 3" },
+      { src: "/images/gallery/kaylie-mitchell/IMG_6889", width: 1179, height: 1555, alt: "Kaylie and Mitchell’s wedding at Paliku Gardens, Kualoa Ranch, photo 4" },
+      { src: "/images/gallery/kaylie-mitchell/IMG_6891", width: 1179, height: 1517, alt: "Kaylie and Mitchell’s wedding at Paliku Gardens, Kualoa Ranch, photo 5" },
+      { src: "/images/gallery/kaylie-mitchell/IMG_6888", width: 1179, height: 1554, alt: "Kaylie and Mitchell’s wedding at Paliku Gardens, Kualoa Ranch, photo 6" },
     ],
   },
   {
     slug: "jennifer-alex",
     title: "Jennifer + Alex",
-    place: "Windward Oʻahu", // venue to come from Yanicke
+    place: "Paliku Gardens, Kualoa Ranch, Kāneʻohe",
+    credit: "Rachel Robertson",
     story: "A ceremony circle looking out to Mokoliʻi, then a reception under draped sailcloth with greenery and candlelight.",
     coverPosition: "50% 0%", // faces sit high in the photo: keep the top in both crops
     coverDrift: 2, // gentle drift so their heads stay in frame
     photos: [
-      { src: "/images/gallery/jennifer-alex/IMG_6903", width: 1179, height: 1671, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 1" },
-      { src: "/images/gallery/jennifer-alex/IMG_6911", width: 1179, height: 880, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 2" },
-      { src: "/images/gallery/jennifer-alex/IMG_6910", width: 1179, height: 1231, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 3" },
-      { src: "/images/gallery/jennifer-alex/IMG_6913", width: 1179, height: 1484, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 4" },
-      { src: "/images/gallery/jennifer-alex/IMG_6905", width: 1179, height: 877, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 5" },
-      { src: "/images/gallery/jennifer-alex/IMG_6906", width: 1179, height: 877, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 6" },
-      { src: "/images/gallery/jennifer-alex/IMG_6907", width: 1179, height: 1558, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 7" },
-      { src: "/images/gallery/jennifer-alex/IMG_6908", width: 1179, height: 1564, alt: "Jennifer and Alex’s wedding on windward Oʻahu, photo 8" },
+      { src: "/images/gallery/jennifer-alex/IMG_6903", width: 1179, height: 1671, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 1" },
+      { src: "/images/gallery/jennifer-alex/IMG_6911", width: 1179, height: 880, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 2" },
+      { src: "/images/gallery/jennifer-alex/IMG_6910", width: 1179, height: 1231, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 3" },
+      { src: "/images/gallery/jennifer-alex/IMG_6913", width: 1179, height: 1484, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 4" },
+      { src: "/images/gallery/jennifer-alex/IMG_6905", width: 1179, height: 877, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 5" },
+      { src: "/images/gallery/jennifer-alex/IMG_6906", width: 1179, height: 877, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 6" },
+      { src: "/images/gallery/jennifer-alex/IMG_6907", width: 1179, height: 1558, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 7" },
+      { src: "/images/gallery/jennifer-alex/IMG_6908", width: 1179, height: 1564, alt: "Jennifer and Alex’s wedding at Paliku Gardens, Kualoa Ranch, photo 8" },
     ],
   },
   {
     slug: "ritu-ravi",
     title: "Ritu + Ravi",
-    place: "Oceanfront on Oʻahu", // venue to come from Yanicke
+    place: "Paradise Cove, Oʻahu",
+    credit: "Fletch Photography",
     story: "An oceanfront ceremony beneath a canopy of blush roses, then dinner and dancing under a clear tent.",
     coverPosition: "50% 0%", // faces sit in the upper part of the photo: keep the top in both crops
     coverDrift: 2, // gentle drift so their heads stay in frame
     photos: [
-      { src: "/images/gallery/ritu-ravi/IMG_6511", width: 1179, height: 1315, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 1" },
-      { src: "/images/gallery/ritu-ravi/IMG_5944", width: 1081, height: 1114, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 2" },
-      { src: "/images/gallery/ritu-ravi/IMG_6933", width: 1153, height: 1408, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 3" },
-      { src: "/images/gallery/ritu-ravi/IMG_6926", width: 1179, height: 1449, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 4" },
-      { src: "/images/gallery/ritu-ravi/IMG_2631", width: 1179, height: 726, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 5" },
-      { src: "/images/gallery/ritu-ravi/IMG_6512", width: 1179, height: 1341, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 6" },
-      { src: "/images/gallery/ritu-ravi/IMG_6508", width: 1179, height: 1265, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 7" },
-      { src: "/images/gallery/ritu-ravi/IMG_6930", width: 1179, height: 1549, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 8" },
-      { src: "/images/gallery/ritu-ravi/IMG_6932", width: 1179, height: 1368, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 9" },
-      { src: "/images/gallery/ritu-ravi/IMG_6927", width: 1179, height: 1557, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 10" },
-      { src: "/images/gallery/ritu-ravi/IMG_6928", width: 1179, height: 1558, alt: "Ritu and Ravi’s oceanfront wedding on Oʻahu, photo 11" },
+      { src: "/images/gallery/ritu-ravi/IMG_6511", width: 1179, height: 1315, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 1" },
+      { src: "/images/gallery/ritu-ravi/IMG_5944", width: 1081, height: 1114, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 2" },
+      { src: "/images/gallery/ritu-ravi/IMG_6933", width: 1153, height: 1408, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 3" },
+      { src: "/images/gallery/ritu-ravi/IMG_6926", width: 1179, height: 1449, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 4" },
+      { src: "/images/gallery/ritu-ravi/IMG_2631", width: 1179, height: 726, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 5" },
+      { src: "/images/gallery/ritu-ravi/IMG_6512", width: 1179, height: 1341, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 6" },
+      { src: "/images/gallery/ritu-ravi/IMG_6508", width: 1179, height: 1265, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 7" },
+      { src: "/images/gallery/ritu-ravi/IMG_6930", width: 1179, height: 1549, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 8" },
+      { src: "/images/gallery/ritu-ravi/IMG_6932", width: 1179, height: 1368, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 9" },
+      { src: "/images/gallery/ritu-ravi/IMG_6927", width: 1179, height: 1557, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 10" },
+      { src: "/images/gallery/ritu-ravi/IMG_6928", width: 1179, height: 1558, alt: "Ritu and Ravi’s wedding at Paradise Cove, photo 11" },
     ],
   },
   {
     slug: "arvind-victoria",
     title: "Arvind + Victoria",
-    place: "St. Peter and Paul Church & Oahu Wedding Villas",
+    place: "Oahu Wedding Villas, Hauʻula",
     credit: "Stephen Ludwig",
     story: "Two cultural ceremonies in one day: a Polish Catholic church ceremony and a beautiful Indian ceremony, leading into a reception that combined both cultures.",
     photos: [

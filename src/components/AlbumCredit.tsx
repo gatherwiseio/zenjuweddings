@@ -1,12 +1,13 @@
 import type { Album } from "@/content/gallery";
 import { vendorCategories } from "@/content/vendors";
 
-const photographers = vendorCategories.find((c) => c.id === "photographers")?.vendors ?? [];
+// Any of her preferred vendors (Red Ring Studio is listed under Videographers).
+const vendors = vendorCategories.flatMap((c) => c.vendors);
 
 // An album's "<place> · Photos by <photographer> · 56 photos" line, on the Gallery page and each album page.
 // A photographer from her preferred vendors links to their own website (new tab).
 export function AlbumCredit({ album }: { album: Album }) {
-  const url = photographers.find((v) => v.name === album.credit)?.url;
+  const url = vendors.find((v) => v.name === album.credit)?.url;
   return (
     <p className="text-meta text-pretty text-ink/70">
       {/* Each "·" stays on the same line as the item after it, so no line ends on a dot. */}

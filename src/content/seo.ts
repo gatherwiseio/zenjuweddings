@@ -80,9 +80,13 @@ export const seo = {
   },
 } satisfies Record<string, PageSeo>;
 
-// Albums: "<Couple> | Gallery | …" and "<Couple> at <place>. <story>". The two whose sentence runs
+// Albums: "<Couple> | Gallery | …" and "<Couple> at <place>. <story>". The ones whose sentence runs
 // past 155 characters have their own shorter description.
 const albumDescriptions: Record<string, string> = {
+  "shereen-robert":
+    "Shereen + Robert at Dillingham Ranch, Waialua, Oahu: a ceremony beneath a great old tree in a ring of violet orchids, then dancing under the lights.",
+  "jennifer-alex":
+    "Jennifer + Alex at Paliku Gardens, Kualoa Ranch: a ceremony circle facing Mokoliʻi, then a reception under sailcloth, greenery and candlelight.",
   "arvind-victoria":
     "Arvind + Victoria at St. Peter and Paul Church and Oahu Wedding Villas: a Polish Catholic ceremony and an Indian ceremony in one day, then one reception.",
   "more-love-stories":
